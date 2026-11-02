@@ -63,6 +63,36 @@ iPhone & iPad app I made for my son to learn to write English (Cambridge Movers 
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**[🗺️ English all levels](https://github.com/oskarko/English-all-levels)**
+
+Printable English grammar mind maps from A1 to C2, explained in Spanish and English: 65 maps, 1,224 pages and 996 exercises with answer keys. Free for families and teachers.
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Puppeteer](https://img.shields.io/badge/Puppeteer-40B5A4?style=flat-square&logo=puppeteer&logoColor=white)
+![PDF](https://img.shields.io/badge/PDF-printable-EC1C24?style=flat-square)
+![CC BY 4.0 + MIT](https://img.shields.io/badge/license-CC%20BY%204.0%20%2B%20MIT-green?style=flat-square)
+
+> ℹ️ Levels follow the public CEFR scale; not affiliated with Cambridge.
+
+</td>
+<td width="50%" valign="top">
+
+**[🗣️ Así suena el inglés](https://github.com/oskarko/English-pronunciation)**
+
+Printable mind maps for American English pronunciation, made for Spanish speakers: 55 maps, 848 exercises, Spanish "anchor" words and 385 QR codes to hear real Americans say each word.
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Puppeteer](https://img.shields.io/badge/Puppeteer-40B5A4?style=flat-square&logo=puppeteer&logoColor=white)
+![PDF](https://img.shields.io/badge/PDF-printable-EC1C24?style=flat-square)
+![CC BY 4.0 + MIT](https://img.shields.io/badge/license-CC%20BY%204.0%20%2B%20MIT-green?style=flat-square)
+
+> ℹ️ QR codes open real speakers on YouGlish; not affiliated with YouGlish.
+
+</td>
+</tr>
 </table>
 
 ![Built with Claude Code](https://img.shields.io/badge/built%20with-Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
