@@ -168,11 +168,12 @@ American English pronunciation for Spanish speakers: 55 mind maps, 848 exercises
 | [**Jack, the Giant**](https://github.com/oskarko/JackTheGiantGame) | iOS game | SpriteKit |
 
 <details>
-<summary><b>🧪 Technical challenges</b>: 16 take-home tests, from Inditex and Leboncoin to TUI and SNGULAR</summary>
+<summary><b>🧪 Technical challenges</b>: 17 take-home tests, from Inditex and Leboncoin to TUI and SNGULAR</summary>
 <br>
 
 | Year | Company | Built with |
 | :-- | :-- | :-- |
+| 2026 | [**ALTEN**](https://github.com/oskarko/ALTEN) | SwiftUI · Swift 6 · Clean Architecture · Swift Testing |
 | 2025 | [**Applivery**](https://github.com/oskarko/Applivery) | SwiftUI · Clean Architecture · Unit tests |
 | 2025 | [**Leboncoin**](https://github.com/oskarko/Leboncoin) | Swift · MVVM · async/await · Unit tests |
 | 2025 | [**Wembley Studios**](https://github.com/oskarko/WembleyStudios) | SwiftUI · MVVM · async/await · Combine |
