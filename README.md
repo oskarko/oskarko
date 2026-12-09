@@ -142,6 +142,24 @@ American English pronunciation for Spanish speakers: 55 mind maps, 848 exercises
 </tr>
 </table>
 
+### 🇩🇪 Learning German, from zero
+
+<sub>The same recipe, now for me: built with Claude Code and free for every Spanish speaker.</sub>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**[🇩🇪 German all levels](https://github.com/oskarko/German-all-levels)**
+
+German from zero to C2 in printable mind maps: grammar and pronunciation explained in Spanish, with phonetic spelling, Spanish "anchor" words, exercises and answer keys. 103 maps planned; A1 and A2 ready.
+
+<img alt="Work in progress" src="https://img.shields.io/badge/status-in%20progress-orange?style=flat-square"> <img alt="PDF" src="https://img.shields.io/badge/PDF-printable-EC1C24?style=flat-square"> <img alt="CC BY 4.0 and MIT" src="https://img.shields.io/badge/CC%20BY%204.0%20%2B%20MIT-green?style=flat-square">
+
+</td>
+</tr>
+</table>
+
 ## 📱 iOS open source
 
 ### 🧩 Libraries and templates
