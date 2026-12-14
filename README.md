@@ -102,6 +102,19 @@ Ad blocker for Chrome, Edge, Brave and Firefox with every "premium" feature incl
 
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+
+**[🐣 PíoPío](https://github.com/oskarko/PioPio)**
+
+macOS menu bar app that keeps your Mac awake and your status green, with an invisible 1 px cursor helper that never fights your mouse.
+
+<img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white"> <img alt="macOS" src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white"> <img alt="Apache-2.0" src="https://img.shields.io/badge/Apache--2.0-blue?style=flat-square">
+
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 ### 🎓 Learning English, made for Mario
